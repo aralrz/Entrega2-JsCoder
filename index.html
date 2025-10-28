@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Historial del Vehículo</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Historial del Vehículo</h1>
+</header>
+
+<main>
+  <section id="acciones">
+    <h2>Elija la accion que desea realizar:</h2>
+    <div class="botones-acciones">
+      <button id="btn-gasto">Registrar Gasto</button>
+      <button id="btn-mant">Registrar Mantenimiento</button>
+      <button id="btn-carga">Registrar Carga de combustible</button>
+      <button onclick="mostrarFormCostoViaje()">Calcular Costo de viaje</button>
+      <button id="btn-total">Ver Total invertido</button>
+      <button id="btn-borrar-todo">Borrar Todo</button>
+    </div>
+  </section>
+
+  <!-- DIV donde se cargan los vectores -->
+  <div id="formulario-area"></div>
+
+  <section id="historial">
+    <h2>Historial</h2>
+    <h3>Gastos</h3>
+    <ul id="lista-gastos"></ul>
+
+    <h3>Mantenimientos</h3>
+    <ul id="lista-mantenimientos"></ul>
+
+    <h3>Cargas de combustible</h3>
+    <ul id="lista-cargas"></ul>
+  </section>
+</main>
+
+<div id="alerta-modal" class="modal" style="display:none;">
+  <div class="modal-contenido">
+    <h3 id="titulo-modal"></h3>
+    <div id="mensaje-modal"></div>
+    <button onclick="cerrarModal()">Cerrar</button>
+  </div>
+</div>
+
+<footer>
+  <p>Simulador de historial de vehículo — Proyecto JS CODERHOUSE</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
